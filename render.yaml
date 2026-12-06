@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: official-deriv-bot-standalone
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: NEXT_PUBLIC_DERIV_APP_ID
+        sync: false
+      - key: NEXT_PUBLIC_DERIV_APP_NAME
+        value: Digit Lord Pro
+      - key: NEXT_PUBLIC_DERIV_REFERRAL_LINK
+        value: https://t.deriv.link?t=3CXHTN2Z9L8A
+      - key: NEXT_PUBLIC_DERIV_ENV
+        value: production
